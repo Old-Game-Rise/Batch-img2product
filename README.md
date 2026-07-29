@@ -2,14 +2,14 @@
 
 A web-ready batch product image maker that transforms normal or professional images into optimized, clean, and standardized product photos. This toolset provides a sequential pipeline for tweaking, cropping, background removal, and resizing images in batch.
 
-## 🚀 Features
+## Features
 
 - **Raw Image Tweaking**: Adjust light, color, and exposure of raw or unprocessed images via a user-friendly GUI.
 - **Batch Cropping**: Precisely crop images to desired dimensions using an interactive Tkinter interface.
 - **Background Removal**: Automatically remove existing backgrounds and replace them with a clean white background, perfect for e-commerce and product catalogs.
 - **Optimized Resizing**: Resize images to web-ready dimensions and compress them into low-space JPEG formats without significant quality loss.
 
-## 🔄 Recommended Workflow
+## Recommended Workflow
 
 For the best results, run the scripts in the following order:
 
@@ -25,7 +25,7 @@ For the best results, run the scripts in the following order:
 4. **`resizer.py`**  
    Resizes the processed images to target dimensions and exports them as highly optimized, low-space JPEG files ready for web deployment.
 
-## 📦 Installation
+## Installation
 
 1. Clone the repository:
    ```bash
@@ -54,7 +54,7 @@ For the best results, run the scripts in the following order:
    > - Fedora: `sudo dnf install python3-tkinter`
    > - Arch Linux: `sudo pacman -S tk`
 
-## 🛠️ Usage
+## Usage
 
 Navigate to the project directory and run the scripts sequentially based on your needs:
 
@@ -72,9 +72,9 @@ python background_remover.py
 python resizer.py
 ```
 
-*💡 Tip: Ensure you have an `input` folder (or the directory specified within each script) containing your source images before running each step.*
+*Tip: Ensure you have an `input` folder (or the directory specified within each script) containing your source images before running each step.*
 
-## 📋 Dependencies
+## Dependencies
 
 This project relies on the following core libraries (see `requirements.txt` for exact versions):
 - **Pillow**: For general image manipulation, format conversion, and Tkinter image compatibility.
@@ -83,14 +83,14 @@ This project relies on the following core libraries (see `requirements.txt` for 
 - **numpy**: For numerical operations during image array processing.
 - **opencv-python**: *(Optional but recommended)* For advanced image reading/writing and processing tasks.
 
-## 📄 License
+## License
 
 This project is open-source. Feel free to modify, distribute, and use it for your personal or commercial projects.
 ```
 
 ---
 
-### 📦 `requirements.txt`
+### `requirements.txt`
 
 ```text
 # Core image processing library
