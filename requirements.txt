@@ -1,0 +1,12 @@
+# Core image processing and GUI support
+Pillow>=10.0.0
+
+# AI-powered background removal
+rembg>=2.0.50
+onnxruntime>=1.15.0
+
+# Numerical operations for image arrays
+numpy>=1.24.0
+
+# Advanced computer vision (often used alongside Pillow for robust batch processing)
+opencv-python>=4.8.0
